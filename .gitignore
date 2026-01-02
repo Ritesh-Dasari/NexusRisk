@@ -137,3 +137,7 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+# --- Missing NexusRisk Essentials ---
+dist/               # Vite's production output
+build/              # Standard backend build folder
+.env.local          # Extra local secrets
